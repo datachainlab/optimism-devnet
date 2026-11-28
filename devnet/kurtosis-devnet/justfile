@@ -65,7 +65,7 @@ op-dispute-mon-image TAG='op-dispute-mon:devnet': (_docker_build_stack TAG "op-d
 op-node-image TAG='op-node:devnet': (_docker_build_stack TAG "op-node-target")
 op-program-image TAG='op-program:devnet': (_docker_build_stack TAG "op-program-target")
 op-proposer-image TAG='op-proposer:devnet': (_docker_build_stack TAG "op-proposer-target")
-op-supervisor-image TAG='op-supervisor:devnet': (_docker_build_stack TAG "op-supervisor-target")
+op-supernode-image TAG='op-supernode:devnet': (_docker_build_stack TAG "op-supernode-target")
 op-wheel-image TAG='op-wheel:devnet': (_docker_build_stack TAG "op-wheel-target")
 op-faucet-image TAG='op-faucet:devnet': (_docker_build_stack TAG "op-faucet-target")
 op-interop-mon-image TAG='op-interop-mon:devnet': (_docker_build_stack TAG "op-interop-mon-target")
@@ -110,6 +110,9 @@ devnet-test DEVNET *TEST: _prerequisites
 
 # Simple devnet
 simple-devnet: (devnet "simple.yaml")
+
+# Two-chain interop devnet for Lagoon
+lagoon-devnet: (devnet "lagoon.yaml")
 
 # Interop devnet
 interop-devnet: (devnet "interop.yaml")

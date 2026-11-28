@@ -39,7 +39,7 @@ chain:
 
 .PHONY: devnet-up
 devnet-up:
-	cd devnet/kurtosis-devnet && GETH_IMAGE=$(GETH_IMAGE) LODESTAR_IMAGE=$(LODESTAR_IMAGE) just simple-devnet
+	cd devnet/kurtosis-devnet && GETH_IMAGE=$(GETH_IMAGE) LODESTAR_IMAGE=$(LODESTAR_IMAGE) just lagoon-devnet
 
 .PHONY: devnet-down
 devnet-down:
