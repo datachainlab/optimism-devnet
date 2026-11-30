@@ -5,9 +5,9 @@ replace:
   # feature/lagoon: adds the `op-supernode` supervisor type on top of the glamsterdam /
   # Upgrade 20 work. It targets ethereum-package@d793f8cb, whose el context
   # new_el_context() requires the `dns_name` arg added in that bump.
-  github.com/datachainlab/optimism-package: github.com/datachainlab/optimism-package@766366b26d886736d1e90ae5ac85a37d2b9a7a08
+  github.com/datachainlab/optimism-package: github.com/datachainlab/optimism-package@25541a16966445068990a1968ac2a5d01c0da0d5
   # Bumped from e964e305 (Sep 2025) to d793f8cb (Apr 2026) to match what
-  # optimism-package@766366b expects. d793f8cb also dropped geth's removed
+  # optimism-package@25541a1 expects. d793f8cb also dropped geth's removed
   # `--allow-insecure-unlock` flag and defaults the genesis generator to 6.x.
   github.com/ethpandaops/ethereum-package: github.com/ethpandaops/ethereum-package@d793f8cb0aebc1218f870f52ea61c8007129203c
   github.com/kurtosis-tech/prometheus-package: github.com/kurtosis-tech/prometheus-package@f5ce159aec728898e3deb827f6b921f8ecfc527f
