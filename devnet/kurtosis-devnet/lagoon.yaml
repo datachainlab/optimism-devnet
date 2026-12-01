@@ -82,7 +82,7 @@ optimism_package:
       network_params:
         network: "kurtosis"
         network_id: "2151909"
-        seconds_per_slot: 2
+        seconds_per_slot: 1
         fjord_time_offset: 0
         granite_time_offset: 0
         holocene_time_offset: 0
