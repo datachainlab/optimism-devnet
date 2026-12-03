@@ -1,6 +1,6 @@
 SED = $(shell which gsed 2>/dev/null || echo sed)
-# Baseline tag; one tag pins the whole stack. op-node/v1.21.0 and op-reth/v2.10.0 are no
-# longer the same commit, so op-reth is built from whatever op-node/v1.21.0 carries.
+# Baseline tag; one tag pins the whole stack. op-node/v1.22.0 is the same commit as
+# op-reth/v2.11.0, kona-node/v1.13.0 and op-supernode/v1.2.1.
 # Callers may override it, but two things have to keep agreeing with whatever they pick:
 #   - the go-ethereum pin in devnet/go.mod. A mismatch fails the build on fields the
 #     older op-geth does not know (e.g. LagoonTime).
@@ -8,7 +8,7 @@ SED = $(shell which gsed 2>/dev/null || echo sed)
 #     devnet/kurtosis-devnet/optimism-package-trampoline/kurtosis.yml. op-deployer and
 #     the package's contract deployment have to agree, or DeploySuperchain reverts with
 #     "unrecognized 4 byte signature".
-OP_TAG ?= op-node/v1.21.0
+OP_TAG ?= op-node/v1.22.0
 # L1 clients, kept identical to the cosmos-ethereum-ibc-lcp e2e devnet.
 GETH_IMAGE ?= ethereum/client-go:v1.17.6
 LODESTAR_IMAGE ?= chainsafe/lodestar:v1.51.0-rc.0
